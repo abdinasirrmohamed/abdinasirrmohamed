@@ -1,202 +1,254 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,45:0B2540,100:00D9FF&height=260&section=header&text=ABDINASIR%20MOHAMED&fontSize=54&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20Healthcare%20Systems%20%E2%80%A2%20Media%20Producer&descSize=17&descAlignY=64&descColor=A5F3FC" width="100%" alt="Abdinasir Mohamed Abukar"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B2545,100:00D9FF&height=250&section=header&text=ABDinasir%20MOHAMED&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=16&descAlignY=58&descColor=BAF7FF&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:0B2545,100:00D9FF\&height=250\&section=header\&text=ABDinasir%20MOHAMED\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER\&descSize=16\&descAlignY=58\&descColor=BAF7FF\&animation=fadeIn)" width="100%" />
 
-<a href="https://github.com/abdinasirrmohamed">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=40&lines=%24+building+healthcare+%26+business+software;%24+from+database+design+to+polished+dashboards;%24+shipping+from+Somalia+%F0%9F%87%B8%F0%9F%87%B4+to+the+world;%24+open+to+projects+and+collaboration" alt="Typing intro"/>
-</a>
+\<a href="[https://github.com/abdinasirrmohamed](https://github.com/abdinasirrmohamed)">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=45&lines=Building+Solutions%2C+Not+Just+Applications.;Engineering+Healthcare+%26+Business+Systems.;Turning+Complex+Problems+Into+Simple+Solutions.;Code.+Create.+Innovate.+Repeat](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&height=45\&lines=Building+Solutions%2C+Not+Just+Applications.;Engineering+Healthcare+%26+Business+Systems.;Turning+Complex+Problems+Into+Simple+Solutions.;Code.+Create.+Innovate.+Repeat)." />
+\</a>
 
-<br/><br/>
+\<p>
+\<a href="[https://github.com/abdinasirrmohamed](https://github.com/abdinasirrmohamed)">\<img src="[https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+\<a href="[https://linkedin.com/in/abdinasirmohamed](https://linkedin.com/in/abdinasirmohamed)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
+\<a href="mailto\:abdinasirmohamedabukar\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=black](https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge\&logo=gmail\&logoColor=black)" />\</a>
+\</p>
 
-<a href="https://github.com/abdinasirrmohamed"><img src="https://img.shields.io/badge/GitHub-abdinasirrmohamed-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/abdinasirmohamed"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:abdinasirmohamedabukar@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-00D9FF?style=for-the-badge&logo=gmail&logoColor=05070D" alt="Email"/></a>
+\<img src="[https://komarev.com/ghpvc/?username=abdinasirrmohamed&style=flat-square&color=00D9FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=abdinasirrmohamed\&style=flat-square\&color=00D9FF\&label=PROFILE+VIEWS)" />
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=abdinasirrmohamed&style=for-the-badge&color=0B2540&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/abdinasirrmohamed?style=for-the-badge&color=0B2540&label=FOLLOWERS&logo=github" alt="Followers"/>
-
-</div>
-
-<br/>
-
-## ⚡ Quick Facts
-
-| | |
-| :-- | :-- |
-| 🌍 **Based in** | Somalia 🇸🇴 |
-| 💼 **Role** | Full Stack Developer |
-| 🏥 **Specialty** | Healthcare management systems |
-| 🧰 **Main stack** | React · Node.js · Spring Boot · Angular · PHP · MySQL |
-| 🎬 **Also** | Photography, videography, and promotional content |
-| 📬 **Open to** | Software projects, collaborations, and new opportunities |
-
-<br/>
-
-## 👨‍💻 About Me
-
-I build software that makes daily operations **faster, simpler, and more reliable**, from the database schema to the dashboard people actually use.
-
-Most of my work is in **healthcare** (clinics, pharmacies, billing) and **business systems** (inventory, POS, school management). Away from the keyboard, I tell visual stories through photography and video.
-
-```javascript
-const abdinasir = {
-  role: "Full Stack Developer",
-  location: "Somalia 🇸🇴",
-  strengths: ["Database design", "REST APIs", "Role-based access", "Dashboards"],
-  building: ["Healthcare systems", "School platforms", "Inventory & POS"],
-  learning: ["System design", "Cloud deployment", "Scalable SaaS"],
-  motto: "Build with purpose. Improve continuously.",
-};
-```
-
-<br/>
-
-## 🧩 What I Can Build For You
-
-<table>
-<tr>
-<td width="25%" align="center" valign="top">
-
-### 🏥
-**Healthcare Systems**
-
-Patients, appointments, prescriptions, pharmacy stock, billing, and reports
-
-</td>
-<td width="25%" align="center" valign="top">
-
-### 🎓
-**School Platforms**
-
-Students, attendance, academics, fees, and administration
-
-</td>
-<td width="25%" align="center" valign="top">
-
-### 📦
-**Inventory & POS**
-
-Products, stock movement, sales, payments, and analytics
-
-</td>
-<td width="25%" align="center" valign="top">
-
-### 🌐
-**Web Apps & APIs**
-
-Responsive interfaces, authentication, and backend integrations
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| | |
-| :--: | :--: |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,js,ts,html,css,tailwind,vite,redux" alt="Frontend"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,php" alt="Backend"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" alt="Databases"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,linux" alt="Tools"/> |
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🏥 Healthcare Management System
-Clinic and pharmacy workflows: patient records, appointments, prescriptions, billing, inventory, and reporting.
-
-![Database design](https://img.shields.io/badge/Database%20design-0B2540?style=flat-square)
-![Access control](https://img.shields.io/badge/Access%20control-0B2540?style=flat-square)
-![Reports](https://img.shields.io/badge/Reports-0B2540?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎓 Madaaris
-A school management platform for student records, attendance, academic operations, and administration.
-
-![EdTech](https://img.shields.io/badge/EdTech-0B2540?style=flat-square)
-![SaaS](https://img.shields.io/badge/SaaS-0B2540?style=flat-square)
-![Management](https://img.shields.io/badge/Management-0B2540?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📦 Inventory & POS
-Product catalogs, stock movements, sales transactions, payments, and operational reports.
-
-![ERP](https://img.shields.io/badge/ERP-0B2540?style=flat-square)
-![POS](https://img.shields.io/badge/POS-0B2540?style=flat-square)
-![Inventory](https://img.shields.io/badge/Inventory-0B2540?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌐 Responsive Web Apps
-Modern interfaces with authentication, API integrations, and practical business features.
-
-![Full stack](https://img.shields.io/badge/Full%20stack-0B2540?style=flat-square)
-![APIs](https://img.shields.io/badge/APIs-0B2540?style=flat-square)
-![UX](https://img.shields.io/badge/UX-0B2540?style=flat-square)
-
-</td>
-</tr>
-</table>
-
-<!-- Tip: add "[View repo →](https://github.com/abdinasirrmohamed/your-repo)" under each project once its repository is public. -->
-
-<br/>
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abdinasirrmohamed&show_icons=true&theme=transparent&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=9CA3AF&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdinasirrmohamed&layout=compact&theme=transparent&hide_border=true&title_color=00D9FF&text_color=9CA3AF&langs_count=8" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=abdinasirrmohamed&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=9CA3AF&dates=9CA3AF" alt="Contribution streak" width="80%"/>
-
-</div>
-
-<br/>
-
-## 🎯 Currently Focused On
-
-- 🏗️ Software architecture and system design
-- 🔌 Backend development and clean API design
-- 🏥 Reliable healthcare and business management apps
-- ☁️ Scalable SaaS and cloud deployment
-- 🎨 UI/UX and creative media production
-
-<br/>
+\</div>
 
 ---
 
-<div align="center">
+## 👨‍💻 About Me
 
-### Have an idea? Let's build it.
+I'm **Abdinasir Mohamed Abukar**, a Full Stack Developer passionate about engineering digital solutions that solve real-world problems.
 
-<a href="mailto:abdinasirmohamedabukar@gmail.com">
-  <img src="https://img.shields.io/badge/Start%20a%20Conversation-00D9FF?style=for-the-badge&logo=minutemailer&logoColor=05070D" alt="Contact me"/>
-</a>
+I specialize in developing modern web applications, healthcare management platforms, business automation systems, and scalable software solutions.
 
-<br/><br/>
+My approach combines clean code, thoughtful architecture, practical functionality, and user-centered design.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,45:0B2540,100:00D9FF&height=90&section=footer" width="100%" alt="Footer"/>
+```javascript
+const developer = {
+    name: "Abdinasir Mohamed Abukar",
+    role: "Full Stack Developer",
+    location: "Mogadishu, Somalia 🇸🇴",
 
-</div>
+    expertise: [
+        "Full Stack Development",
+        "Healthcare Management Systems",
+        "Business Automation",
+        "Database Architecture",
+        "REST API Development"
+    ],
+
+    technologies: {
+        frontend: ["React", "Next.js", "Angular", "TypeScript"],
+        backend: ["Node.js", "Express.js", "Spring Boot", "PHP"],
+        databases: ["MySQL", "MongoDB", "PostgreSQL"],
+        tools: ["Git", "Docker", "Postman", "Figma"]
+    },
+
+    interests: [
+        "Software Architecture",
+        "Cloud Computing",
+        "Scalable SaaS Platforms",
+        "Creative Media Production"
+    ],
+
+    philosophy: "Build meaningful things that make a difference."
+};
+```
+
+## ⚡ What I Do
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🏥 Healthcare Technology
+
+- Clinic management systems
+- Pharmacy management
+- Patient management
+- Laboratory workflows
+- Billing and financial reports
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎓 Education Technology
+
+- School management platforms
+- Student information systems
+- Attendance management
+- Academic administration
+- School fee management
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📦 Business Solutions
+
+- Inventory management
+- POS and billing systems
+- Sales management
+- Business automation
+- Reporting and analytics
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🌐 Web Engineering
+
+- Responsive web applications
+- RESTful API development
+- Authentication systems
+- Database architecture
+- Admin dashboards
+
+\</td>
+\</tr>
+\</table>
+
+## 🛠️ Technology Arsenal
+
+\<div align="center">
+
+### Frontend Development
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,vite,redux](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,vite,redux)" />
+
+### Backend Development
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,java,spring,php](https://skillicons.dev/icons?i=nodejs,express,java,spring,php)" />
+
+### Databases & Infrastructure
+
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,linux,git,github](https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,linux,git,github)" />
+
+### Tools & Design
+
+\<img src="[https://skillicons.dev/icons?i=vscode,postman,figma,photoshop,premiere](https://skillicons.dev/icons?i=vscode,postman,figma,photoshop,premiere)" />
+
+\</div>
+
+## 🚀 Featured Engineering Projects
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🏥 Healthcare Management Ecosystem
+
+Comprehensive healthcare software designed to connect clinic operations, patient care, pharmacy, laboratory, billing, and reporting.
+
+**Core modules**
+
+- Patient & appointment management
+- Doctor & laboratory workflows
+- Pharmacy & inventory
+- Billing & financial reporting
+
+`React` `PHP` `MySQL` `REST API`
+
+\</td> \<td width="50%" valign="top">
+
+### 🎓 Madaaris — School Management
+
+A digital platform designed to simplify school administration and academic operations.
+
+**Core modules**
+
+- Student information management
+- Attendance tracking
+- Academic management
+- Fees & financial operations
+
+`Angular` `Laravel` `MySQL`
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 📦 BILLPRO — Billing & Business Management
+
+A business billing solution focused on sales operations, financial transactions, and business reporting.
+
+**Core modules**
+
+- Billing & invoicing
+- Product management
+- Sales & payments
+- Financial analytics
+
+`React` `Node.js` `MongoDB`
+
+\</td> \<td width="50%" valign="top">
+
+### 🌐 Custom Web Applications
+
+Modern web solutions built around real business requirements, usability, and maintainable architecture.
+
+**Core features**
+
+- Authentication & authorization
+- Responsive interfaces
+- API integrations
+- Role-based dashboards
+
+`React` `Next.js` `TypeScript`
+
+\</td> \</tr> \</table>
+
+> Project descriptions represent development areas; add repository links and live demos when the corresponding projects are publicly available.
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abdinasirrmohamed&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=CBD5E1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=abdinasirrmohamed\&show_icons=true\&hide_border=true\&bg_color=050816\&title_color=00D9FF\&icon_color=00D9FF\&text_color=CBD5E1\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abdinasirrmohamed&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=CBD5E1&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=abdinasirrmohamed\&layout=compact\&hide_border=true\&bg_color=050816\&title_color=00D9FF\&text_color=CBD5E1\&langs_count=8)" />
+
+\<img width="80%" src="[https://streak-stats.demolab.com?user=abdinasirrmohamed&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=CBD5E1&dates=94A3B8](https://streak-stats.demolab.com?user=abdinasirrmohamed\&hide_border=true\&background=050816\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF\&sideLabels=CBD5E1\&dates=94A3B8)" />
+
+\</div>
+
+## 🐍 Contribution Journey
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/abdinasirrmohamed/abdinasirrmohamed/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/abdinasirrmohamed/abdinasirrmohamed/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution animation" />
+
+\</div>
+
+*To activate the contribution animation, configure the GitHub Actions workflow in your profile repository.*
+
+## 🎯 Current Focus
+
+- 🏗️ Advanced software architecture and system design
+- ⚙️ Building scalable backend applications
+- 🏥 Developing interconnected healthcare platforms
+- ☁️ Cloud deployment and SaaS engineering
+- 🎨 Improving UI/UX and creative media production
+
+## 🤝 Let's Build Something Meaningful
+
+Have a project, business idea, or collaboration in mind?
+
+I'm always interested in building technology that creates real value.
+
+\<div align="center">
+
+\<a href="mailto\:abdinasirmohamedabukar\@gmail.com"> \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20WORK%20TOGETHER-00D9FF?style=for-the-badge&logo=minutemailer&logoColor=050816" /> \</a>
+
+\<br/>\<br/>
+
+**Abdinasir Mohamed Abukar**
+
+*Full Stack Developer | Software Engineer | Technology Enthusiast*
+
+**Mogadishu, Somalia 🇸🇴**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0B2545,100:050816&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:0B2545,100:050816\&height=120\&section=footer)" width="100%" />
+
+\</div>
