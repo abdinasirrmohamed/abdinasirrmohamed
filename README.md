@@ -1,82 +1,113 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080B16,50:123047,100:00D9FF&height=240&section=header&text=Abdinasir%20Mohamed&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Healthcare%20Tech%20%C2%B7%20Creative%20Media&descSize=16&descAlignY=62" width="100%" alt="Abdinasir Mohamed Abukar"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,45:0B2540,100:00D9FF&height=260&section=header&text=ABDINASIR%20MOHAMED&fontSize=54&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20Healthcare%20Systems%20%E2%80%A2%20Media%20Producer&descSize=17&descAlignY=64&descColor=A5F3FC" width="100%" alt="Abdinasir Mohamed Abukar"/>
 
 <a href="https://github.com/abdinasirrmohamed">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=640&lines=Building+technology+that+solves+real+problems;Healthcare+%26+business+management+systems;Clean+APIs.+Solid+databases.+Useful+dashboards.;Based+in+Somalia+%F0%9F%87%B8%F0%9F%87%B4" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&height=40&lines=%24+building+healthcare+%26+business+software;%24+from+database+design+to+polished+dashboards;%24+shipping+from+Somalia+%F0%9F%87%B8%F0%9F%87%B4+to+the+world;%24+open+to+projects+and+collaboration" alt="Typing intro"/>
 </a>
-
-<br/>
-
-<a href="https://github.com/abdinasirrmohamed"><img src="https://img.shields.io/badge/GitHub-abdinasirrmohamed-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/abdinasirmohamed"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:abdinasirmohamedabukar@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=abdinasirrmohamed&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/abdinasirrmohamed?style=flat-square&color=0EA5E9&label=FOLLOWERS" alt="Followers"/>
+<a href="https://github.com/abdinasirrmohamed"><img src="https://img.shields.io/badge/GitHub-abdinasirrmohamed-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/abdinasirmohamed"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:abdinasirmohamedabukar@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-00D9FF?style=for-the-badge&logo=gmail&logoColor=05070D" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=abdinasirrmohamed&style=for-the-badge&color=0B2540&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/abdinasirrmohamed?style=for-the-badge&color=0B2540&label=FOLLOWERS&logo=github" alt="Followers"/>
 
 </div>
 
----
+<br/>
 
-## 👋 About
+## ⚡ Quick Facts
 
-I'm a **Full Stack Developer from Somalia 🇸🇴** who builds practical software that makes everyday operations faster and simpler. I work across the whole stack, from database design and backend logic to responsive interfaces and dashboards.
+| | |
+| :-- | :-- |
+| 🌍 **Based in** | Somalia 🇸🇴 |
+| 💼 **Role** | Full Stack Developer |
+| 🏥 **Specialty** | Healthcare management systems |
+| 🧰 **Main stack** | React · Node.js · Spring Boot · Angular · PHP · MySQL |
+| 🎬 **Also** | Photography, videography, and promotional content |
+| 📬 **Open to** | Software projects, collaborations, and new opportunities |
 
-Most of my work is in **healthcare systems** and **business applications**. Alongside development, I produce media: photography, videography, and promotional content.
+<br/>
+
+## 👨‍💻 About Me
+
+I build software that makes daily operations **faster, simpler, and more reliable**, from the database schema to the dashboard people actually use.
+
+Most of my work is in **healthcare** (clinics, pharmacies, billing) and **business systems** (inventory, POS, school management). Away from the keyboard, I tell visual stories through photography and video.
 
 ```javascript
 const abdinasir = {
   role: "Full Stack Developer",
   location: "Somalia 🇸🇴",
-  focus: ["Healthcare Tech", "Business Systems", "SaaS", "Media Production"],
-  stack: ["React", "Node.js", "Spring Boot", "Angular", "PHP", "MySQL"],
-  currentlyLearning: ["System design", "Cloud deployment", "Scalable SaaS"],
-  mindset: "Build with purpose. Improve continuously.",
+  strengths: ["Database design", "REST APIs", "Role-based access", "Dashboards"],
+  building: ["Healthcare systems", "School platforms", "Inventory & POS"],
+  learning: ["System design", "Cloud deployment", "Scalable SaaS"],
+  motto: "Build with purpose. Improve continuously.",
 };
 ```
 
----
+<br/>
 
-## 🛠️ What I Build
+## 🧩 What I Can Build For You
 
-| 💻 Full Stack Apps | 🏥 Healthcare Tech |
-| :-- | :-- |
-| REST APIs and backend logic | Clinic and patient management |
-| Authentication and role-based access | Pharmacy and inventory control |
-| Responsive dashboards | Appointments and billing |
-| Frontend and backend integration | Reports and analytics |
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
 
-| 🏢 Business Systems | 🎬 Creative Media |
-| :-- | :-- |
-| School management platforms | Photography and videography |
-| ERP and POS systems | Event and documentary coverage |
-| Inventory and stock control | Promotional video production |
-| Workflow automation | Editing and visual storytelling |
+### 🏥
+**Healthcare Systems**
 
----
+Patients, appointments, prescriptions, pharmacy stock, billing, and reports
 
-## ⚡ Tech Stack
+</td>
+<td width="25%" align="center" valign="top">
+
+### 🎓
+**School Platforms**
+
+Students, attendance, academics, fees, and administration
+
+</td>
+<td width="25%" align="center" valign="top">
+
+### 📦
+**Inventory & POS**
+
+Products, stock movement, sales, payments, and analytics
+
+</td>
+<td width="25%" align="center" valign="top">
+
+### 🌐
+**Web Apps & APIs**
+
+Responsive interfaces, authentication, and backend integrations
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,js,ts,html,css,tailwind,vite,redux" alt="Frontend"/>
-
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,php" alt="Backend"/>
-
-**Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" alt="Databases"/>
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,linux" alt="Tools"/>
+| | |
+| :--: | :--: |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,js,ts,html,css,tailwind,vite,redux" alt="Frontend"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,php" alt="Backend"/> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" alt="Databases"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,linux" alt="Tools"/> |
 
 </div>
 
----
+<br/>
 
 ## 🚀 Featured Projects
 
@@ -84,46 +115,54 @@ const abdinasir = {
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 Healthcare Management
-Clinic and pharmacy workflows covering patient records, appointments, prescriptions, billing, inventory, and reporting.
+#### 🏥 Healthcare Management System
+Clinic and pharmacy workflows: patient records, appointments, prescriptions, billing, inventory, and reporting.
 
-`Database design` `Access control` `Reports`
+![Database design](https://img.shields.io/badge/Database%20design-0B2540?style=flat-square)
+![Access control](https://img.shields.io/badge/Access%20control-0B2540?style=flat-square)
+![Reports](https://img.shields.io/badge/Reports-0B2540?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Madaaris
+#### 🎓 Madaaris
 A school management platform for student records, attendance, academic operations, and administration.
 
-`EdTech` `Management system` `SaaS`
+![EdTech](https://img.shields.io/badge/EdTech-0B2540?style=flat-square)
+![SaaS](https://img.shields.io/badge/SaaS-0B2540?style=flat-square)
+![Management](https://img.shields.io/badge/Management-0B2540?style=flat-square)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📦 Inventory & POS
-Product, stock movement, sales, and payment management with operational reports.
+#### 📦 Inventory & POS
+Product catalogs, stock movements, sales transactions, payments, and operational reports.
 
-`ERP` `POS` `Inventory`
+![ERP](https://img.shields.io/badge/ERP-0B2540?style=flat-square)
+![POS](https://img.shields.io/badge/POS-0B2540?style=flat-square)
+![Inventory](https://img.shields.io/badge/Inventory-0B2540?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 Web Applications
-Responsive apps with modern interfaces, authentication, API integrations, and practical business features.
+#### 🌐 Responsive Web Apps
+Modern interfaces with authentication, API integrations, and practical business features.
 
-`Full stack` `APIs` `UX`
+![Full stack](https://img.shields.io/badge/Full%20stack-0B2540?style=flat-square)
+![APIs](https://img.shields.io/badge/APIs-0B2540?style=flat-square)
+![UX](https://img.shields.io/badge/UX-0B2540?style=flat-square)
 
 </td>
 </tr>
 </table>
 
-<!-- Tip: add a link under each project once its repository is public, e.g. [View repo →](https://github.com/abdinasirrmohamed/your-repo) -->
+<!-- Tip: add "[View repo →](https://github.com/abdinasirrmohamed/your-repo)" under each project once its repository is public. -->
 
----
+<br/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -134,30 +173,30 @@ Responsive apps with modern interfaces, authentication, API integrations, and pr
 
 </div>
 
----
+<br/>
 
-## 🎯 Current Focus
+## 🎯 Currently Focused On
 
 - 🏗️ Software architecture and system design
+- 🔌 Backend development and clean API design
 - 🏥 Reliable healthcare and business management apps
-- 🔌 Backend development and API design
 - ☁️ Scalable SaaS and cloud deployment
 - 🎨 UI/UX and creative media production
+
+<br/>
 
 ---
 
 <div align="center">
 
-### Let's build something meaningful.
-
-*Open to collaborations, software projects, and new opportunities.*
+### Have an idea? Let's build it.
 
 <a href="mailto:abdinasirmohamedabukar@gmail.com">
-  <img src="https://img.shields.io/badge/Let's%20Talk-00D9FF?style=for-the-badge&logo=minutemailer&logoColor=08111F" alt="Contact me"/>
+  <img src="https://img.shields.io/badge/Start%20a%20Conversation-00D9FF?style=for-the-badge&logo=minutemailer&logoColor=05070D" alt="Contact me"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:123047,100:00D9FF&height=100&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,45:0B2540,100:00D9FF&height=90&section=footer" width="100%" alt="Footer"/>
 
 </div>
